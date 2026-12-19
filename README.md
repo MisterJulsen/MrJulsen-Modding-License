@@ -3,7 +3,7 @@
 A **source-available** license created specifically for Minecraft mods. The core concepts of this license are: Players, modpack creators, server owners and other developers can use the mods freely. Re-uploads and competing forks are not permitted while the project is maintained. Once a project is abandoned, it automatically becomes available under the GNU LGPL 3.0.
 
 > [!IMPORTANT]
-> This is a non-binding summary. Only the [license text](LICENSE.md) is legally binding. This license is source-available, not open source.
+> This is a non-binding summary. Only the [license text](./LICENSE.md) is legally binding. This license is source-available, not open source.
 
 ### ✅ You may
 
@@ -44,7 +44,7 @@ This license is not suitable for every project. Libraries and other projects tha
 ## How to use
 
 1. Copy [LICENSE.md](./LICENSE.md) into the main branch of your repository and replace `[YEAR]` and `[AUTHOR]`.
-2. Copy [DECLARATIONS.md](./Templates/DECLARATIONS.md) into the main branch of your repository and fill in the gaps. [See the example of the declarations file here](./Example/DECLARATIONS.example.md).
+2. Copy [DECLARATIONS.md](./Templates/DECLARATIONS.md) into the main branch of your repository and fill in the gaps. [See the example of the declarations file here](./Examples/DECLARATIONS.md).
 3. Add a License section to your README that refers to both files.
 4. Use `LicenseRef-MrJulsen-Modding-License-1.0` as license identifier in your mod metadata and select a custom license on Modrinth and CurseForge.
 
